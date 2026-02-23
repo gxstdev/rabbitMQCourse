@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: rabbitmq-listener-app
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: miroca
+    # Ajustes padrões do listener (podem ficar como estão para estudo)
+    listener:
+      simple:
+        acknowledge-mode: auto
+        concurrency: 1
+        max-concurrency: 1
+
+app:
+  queue-name: q.miroca.test
+  exchange-name: ex.gabi
+  routing-key: test
+
+logging:
+  level:
+    root: INFO
+    com.gabriela.rabbitmq: INFO
+

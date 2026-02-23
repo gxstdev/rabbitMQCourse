@@ -1,0 +1,3 @@
+/home/gabriela/estudos/rabbitmqCouse/rabbitmq-listener-app/src/main/java/com/gabriela/rabbitmq/RabbitmqListenerAppApplication.java
+/home/gabriela/estudos/rabbitmqCouse/rabbitmq-listener-app/src/main/java/com/gabriela/rabbitmq/config/RabbitConfig.java
+/home/gabriela/estudos/rabbitmqCouse/rabbitmq-listener-app/src/main/java/com/gabriela/rabbitmq/listener/SimpleListener.java

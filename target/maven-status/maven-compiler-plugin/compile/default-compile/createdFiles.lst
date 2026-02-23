@@ -1,0 +1,3 @@
+com/gabriela/rabbitmq/config/RabbitConfig.class
+com/gabriela/rabbitmq/RabbitmqListenerAppApplication.class
+com/gabriela/rabbitmq/listener/SimpleListener.class
